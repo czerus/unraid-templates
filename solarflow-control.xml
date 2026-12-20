@@ -13,7 +13,7 @@
   <Category>HomeAutomation:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://zendure.de/cdn/shop/files/520_200x.png?v=1718071724</Icon>
+  <Icon>https://raw.githubusercontent.com/czerus/unraid-templates/main/images/solarflow-control-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

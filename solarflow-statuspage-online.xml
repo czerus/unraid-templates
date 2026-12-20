@@ -14,7 +14,7 @@ This is ONLINE version that requires ZENDURE account.</Overview>
   <Category>HomeAutomation:</Category>
   <WebUI>http://[IP]:[PORT:5000]</WebUI>
   <TemplateURL/>
-  <Icon>https://eu.zendure.com/cdn/shop/files/zendure-infinity-energy-logo.png?v=1717494382&amp;amp;width=120</Icon>
+  <Icon>https://raw.githubusercontent.com/czerus/unraid-templates/main/images/solarflow-statuspage-online-icon.png</Icon>
   <ExtraParams/>
   <PostArgs>--online</PostArgs>
   <CPUset/>
